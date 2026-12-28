@@ -1,8 +1,9 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>AI Study Planner | Entry</title>
+    <title>Edu Pilot</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -23,7 +24,7 @@
         </form>
 
         <form action="goal.jsp">
-            <button type="submit"><i class="fas fa-magic"></i> Score Prediction</button>
+            <button type="submit"><i class="fas fa-magic"></i> Score Projection</button>
         </form>
 
         <form action="subjects">
@@ -36,7 +37,7 @@
 
         <form action="studySession" method="post">
             <label style="display: block; margin-bottom: 10px; color: var(--text-muted); font-size: 14px; text-align: left;"><i class="fas fa-clock"></i> Study Hours Today:</label>
-            <input type="number" name="hours" min="0" max="12" placeholder="e.g. 5" required>
+            <input type="number" name="hours" min="0" max="24" step="0.25" placeholder="e.g. 5" required>
             <button type="submit" class="btn-save">Save Study Session</button>
         </form>
 

@@ -20,5 +20,5 @@ jobs:
         distribution: 'temurin'
         cache: maven
 
-    - name: Compile and Test Build with Maven
-      run: mvn -B compile
+    - name: Test, compile pages and package
+      run: mvn -B package

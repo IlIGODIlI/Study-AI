@@ -1,8 +1,9 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Add Subject | AI Planner</title>
+    <title>Add Subject | Edu Pilot</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
     
     <link rel="stylesheet" href="css/style.css">
@@ -22,7 +23,7 @@
             <form action="subjects" method="post">
                 <div class="input-group">
                     <label>Subject Name</label>
-                    <input type="text" name="subject" placeholder="Enter subject name" required>
+                    <input type="text" name="subject" maxlength="100" placeholder="Enter subject name" required>
                 </div>
 
                 <div class="input-group">
@@ -32,17 +33,17 @@
 
                 <div class="input-group">
                     <label>Mastery Score (%)</label>
-                    <input type="number" name="mastery_score" min="0" max="100" placeholder="e.g. 65">
+                    <input type="number" name="mastery_score" min="0" max="100" placeholder="e.g. 65" required>
                 </div>
 
                 <div class="input-group">
                     <label>Accuracy (%)</label>
-                    <input type="number" step="0.1" name="accuracy" min="0" max="100" placeholder="e.g. 72.5">
+                    <input type="number" step="0.1" name="accuracy" min="0" max="100" placeholder="e.g. 72.5" required>
                 </div>
 
                 <div class="input-group">
                     <label>Exam Date</label>
-                    <input type="date" name="examDate">
+                    <input type="date" name="examDate" required>
                 </div>
 
                 <button type="submit">

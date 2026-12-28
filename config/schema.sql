@@ -15,16 +15,8 @@ CREATE TABLE IF NOT EXISTS `subjects` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 2. Study Sessions Table: Stores daily study session logs for tracking consistency
--- CRITICAL FIX: Column renamed from 'hours_spent' (incorrect in GUIDE) to 'hours' to match servlet queries.
 CREATE TABLE IF NOT EXISTS `study_sessions` (
     `id` INT AUTO_INCREMENT PRIMARY KEY,
     `study_date` DATE UNIQUE DEFAULT (CURRENT_DATE),
     `hours` DECIMAL(4,2) NOT NULL DEFAULT 0.00
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
--- Seed Today's Log
--- Since the application performs only an UPDATE query when saving daily hours, 
--- a record for the current date must exist. This seed statement ensures a starting point.
-INSERT INTO `study_sessions` (`study_date`, `hours`) 
-VALUES (CURRENT_DATE(), 0.00)
-ON DUPLICATE KEY UPDATE `hours` = `hours`;
